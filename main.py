@@ -27,3 +27,11 @@ def view_books():
 if __name__ == "__main__":
     add_book("Python Basics", "John")
     view_books()
+
+def search_book(title):
+    books = load_books()
+    for book in books:
+        if book["title"].lower() == title.lower():
+            print("Book found:", book)
+            return
+    print("Book not found!")
