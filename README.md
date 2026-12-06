@@ -1,45 +1,56 @@
 
-# Hand Gesture Recognition in Sign Language
+Hand Gesture Recognition in Sign Language
 
-## Project Overview
-This project uses Computer Vision and MediaPipe to detect hand landmarks and recognize basic hand gestures based on raised fingers.
+Project Overview
 
-## Features
+A computer vision project that detects hand landmarks and recognizes basic hand gestures using Python and MediaPipe.
+
+Features
+
 - Hand Detection
 - 21 Hand Landmark Detection
 - Finger Counting
 - Basic Gesture Recognition
-- Real-time Webcam Recognition (Laptop/Desktop)
+- Real-time Webcam Recognition
 
-## Supported Gestures
-- FIST
-- ONE
-- TWO
-- THREE
-- FOUR
-- OPEN PALM
+Supported Gestures
 
-## Technologies Used
+Finger Count| Gesture
+0| FIST
+1| ONE
+2| TWO
+3| THREE
+4| FOUR
+5| OPEN PALM
+
+Technologies Used
+
 - Python
 - OpenCV
 - MediaPipe
 - NumPy
 
-## Installation
-
-Install the required libraries:
+Installation
 
 pip install -r requirements.txt
 
-## Run the Project
+Run the Project
 
 python main.py
 
-## Project Type
-Mini Computer Vision Project
+Press Q to close the webcam window.
 
-## Developer
+Limitations
+
+- This is a basic finger-counting prototype.
+- It is not a complete Sign Language translation system.
+- Recognition may vary depending on lighting and hand position.
+- Webcam support is intended for laptop or desktop.
+
+Developer
+
 Ponnam Suresh
 
-## Note
-This is a basic finger-count gesture recognition prototype. It is not a complete Sign Language translation system.
+Project Type
+
+Mini Computer Vision Project
