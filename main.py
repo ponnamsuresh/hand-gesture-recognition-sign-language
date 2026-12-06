@@ -35,3 +35,13 @@ def search_book(title):
             print("Book found:", book)
             return
     print("Book not found!")
+
+def delete_book(title):
+    books = load_books()
+    for book in books:
+        if book["title"].lower() == title.lower():
+            books.remove(book)
+            save_books(books)
+            print("Book deleted successfully!")
+            return
+    print("Book not found!")
