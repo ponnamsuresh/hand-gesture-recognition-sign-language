@@ -1,0 +1,29 @@
+import json
+
+FILE_NAME = "library.json"
+
+def load_books():
+    try:
+        with open(FILE_NAME, "r") as file:
+            return json.load(file)
+    except FileNotFoundError:
+        return []
+
+def save_books(books):
+    with open(FILE_NAME, "w") as file:
+        json.dump(books, file, indent=4)
+
+def add_book(title, author):
+    books = load_books()
+    books.append({"title": title, "author": author})
+    save_books(books)
+    print("Book added successfully!")
+
+def view_books():
+    books = load_books()
+    for book in books:
+        print(book["title"], "-", book["author"])
+
+if __name__ == "__main__":
+    add_book("Python Basics", "John")
+    view_books()
