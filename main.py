@@ -45,3 +45,14 @@ def delete_book(title):
             print("Book deleted successfully!")
             return
     print("Book not found!")
+
+def update_book(old_title, new_title, new_author):
+    books = load_books()
+    for book in books:
+        if book["title"].lower() == old_title.lower():
+            book["title"] = new_title
+            book["author"] = new_author
+            save_books(books)
+            print("Book updated successfully!")
+            return
+    print("Book not found!")
